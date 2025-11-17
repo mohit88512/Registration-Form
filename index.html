@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>form task1</title>
+  <style>
+    .nav, .heading, .form, .footer{
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.20);
+    }
+    .nav{
+      background-color: white;
+      border-radius: 4px;
+      color: blue;
+      height: 80px; 
+      text-align: center;
+      margin: auto;
+      width: 728px;
+
+      h2{
+        padding-top: 10px;
+      }
+    }
+    .heading{
+      text-align: center;
+      background-color: rgb(235, 85, 208);
+      color: white;
+      width: 728px;
+      height: 80px;
+      margin: auto;
+      border-radius: 4px;
+    }
+    .form{
+      margin: auto;
+      width: 55%;
+      background-color: #f7cbef;
+      padding: 20px;
+    } 
+    .name,.mail_number {
+      width: 220px;
+      height: 30px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+      padding-left: 10px;
+    }
+    .dob{
+      width: 190px;
+      height: 26px;
+      margin-top: 10px; 
+      margin-bottom: 10px;
+      margin-right: 30px;
+    }
+    #city, #code, #state{
+      width: 170px;
+      height: 25px;
+    }
+    .hobby, .course{
+      margin-right: 15px;
+    }
+    table{
+      background-color: white;
+      td{
+        padding: 5px;
+      };
+    }
+    button{
+      width: 100px;
+      height: 30px;
+    }
+    .footer{
+      text-align: center;
+      margin: auto;
+      background-color: white;
+      width: 728px;
+      height: 80px;
+      color: green;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+    <div class="nav">
+      <h2>Modern Registration Form</h2>
+    </div>
+    <div class="heading">
+        <h1>Student Registration Form</h1>
+      </div>
+    <div class="form">
+      
+
+      <form action="">
+        <label for="firstname">First Name</label>
+        <input type="text" name="firstname" class="name" placeholder="Enter First Name">
+
+        <label for="lastname">Last Name</label>
+        <input type="text" name="lastname" class="name" placeholder="Enter Last Name">
+
+        <br>
+        <br>
+        <label for="dob">Date of Birth</label>
+        <br>
+        <select name="dob" class="dob">
+          <option value="" selected>Day</option>
+        </select>
+        <select name="dob" class="dob">
+          <option value="" selected>Months</option>
+        </select>
+        <select name="dob" class="dob">
+          <option value="" selected>Year</option>
+        </select>
+
+        <br><br>
+
+        <label for="mail">Email ID</label>
+        <input type="email" name="mail" class="mail_number" placeholder="Enter email address">
+
+
+        <label for="number" class="mail_number">Phone Number</label>
+        <input type="number" name="number" class="mail_number" placeholder="Enter 10-digit mobile number">
+
+        <br><br>
+
+        <label for="gender">Gender</label><br><br>
+        <label><input type="radio" name="gender" id="gender" value="Male">Male</label>
+        <label><input type="radio" name="gender" id="gender" value="Female">female</label>
+
+        <br><br>
+
+        <label for="address">address</label><br><br>
+        <textarea name="address" id="" placeholder="Enter your full address" style="width: 680px; height: 80px;"></textarea>
+
+        <br><br>
+
+        <label for="city">City</label>
+        <input type="text" name="city" id="city" placeholder="Enter city">
+
+        <label for="code">PIN Code</label>
+        <input type="number" name="code" id="code" placeholder="Enter 6-digit PIN code">
+
+        <label for="state">State</label>
+        <input type="text" name="state" id="state" placeholder="Enter state">
+
+        <br><br>
+
+        <label for="hobby">hobbies</label><br><br>
+        <label><input type="checkbox" name="hobby" class="hobby">Drawing</label>
+        <label><input type="checkbox" name="hobby" class="hobby">Singing</label>
+        <label><input type="checkbox" name="hobby" class="hobby">Dancing</label>
+        <label><input type="checkbox" name="hobby" class="hobby">Sketching</label>
+        <label><input type="checkbox" name="hobby" class="hobby">Others</label>
+
+        <br><br>
+
+        <label for="Qualification">Qualification</label>
+        <table>
+          <thead>
+            <th>Sr.No.</th>
+            <th>Examination</th>
+            <th>Board</th>
+            <th>precentage</th>
+            <th>Year of Passing</th>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Class X</td>
+              <td><input type="text"  ></td>
+              <td><input type="text"  ></td>
+              <td><input type="text"  ></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Class XII</td>
+              <td><input type="text"  ></td>
+              <td><input type="text"  ></td>
+              <td><input type="text"  ></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Graduation</td>
+              <td><input type="text"  ></td>
+              <td><input type="text"  ></td>
+              <td><input type="text"  ></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Masters</td>
+              <td><input type="text"  ></td>
+              <td><input type="text"  ></td>
+              <td><input type="text"  ></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <br><br>
+
+        <label for="course">Courses Applied For</label><br>
+        <label><input type="radio" name="course" class="course" value="BCA">BCA</label>
+        <label><input type="radio" name="course" class="course" value="B.Com">B.Com</label>
+        <label><input type="radio" name="course" class="course" value="B.Sc">B.Sc</label>
+        <label><input type="radio" name="course" class="course" value="B.A">B.A</label>
+
+        <br><br>
+
+        <button type="reset">Reset</button>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div class="footer">
+      <h2>Professional Registration Form</h2>
+    </div>
+</body>
+</html>
